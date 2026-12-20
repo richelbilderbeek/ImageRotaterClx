@@ -8,5 +8,4 @@ Image Rotater (CLX) is one of [Richèl Bilderbeek's tools](https://richelbilderb
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/ImageRotaterClx)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
