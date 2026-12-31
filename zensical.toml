@@ -2,7 +2,7 @@
 site_name = "Image Rotater (CLX)"
 site_url = "https://richelbilderbeek.github.io/ImageRotaterClx/"
 repo_url = "https://github.com/richelbilderbeek/ImageRotaterClx"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 # Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
 extra_javascript = [
